@@ -1,0 +1,16 @@
+@model CollegeManagementSystem.Models.Student
+@{
+    ViewData["Title"] = "Delete Student";
+}
+
+<div class="delete-page">
+    <p class="eyebrow">Student Management</p>
+    <h1>Delete student?</h1>
+    <p>Are you sure you want to delete this student?</p>
+    <div class="delete-summary"><strong>@Model.FirstName @Model.LastName</strong><span>@Model.Email</span></div>
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="StudentId" />
+        <button type="submit" class="btn btn-danger">Yes, Delete</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+    </form>
+</div>

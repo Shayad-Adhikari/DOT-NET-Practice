@@ -1,0 +1,374 @@
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/appsettings.Development.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/appsettings.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.staticwebassets.runtime.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.staticwebassets.endpoints.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.deps.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.runtimeconfig.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.pdb
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Humanizer.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Mono.TextTemplating.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/MySqlConnector.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/System.CodeDom.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.AttributedModel.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.Convention.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.Hosting.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.Runtime.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.csproj.AssemblyReference.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.AssemblyInfoInputs.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.AssemblyInfo.cs
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.csproj.CoreCompileInputs.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.RazorAssemblyInfo.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.RazorAssemblyInfo.cs
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/scopedcss/bundle/CollegeManagementSystem.styles.css
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/scopedcss/projectbundle/CollegeManagementSystem.bundle.scp.css
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/tj2752adt2-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/131xwovq4l-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/vfwy55lby7-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/fgqyaf26r9-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/1x4nmecaak-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ybg9xzhd2a-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/2vuudod182-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/hyr1qgjnoo-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/v7ahl3bhc0-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/atli1xf0qo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/osurvf1e9w-{0}-ub07r2b239-ub07r2b239.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/549qqwkhv1-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/udux3tabai-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/4hejuv2vky-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/yjp8wodec2-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/4kh8777lh9-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/q5315wmcv6-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/5uycx98f2i-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/5ov44pnqwe-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/f8hzr9f80o-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/qsoelexpzo-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/elwom5zu8b-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/29uv8b5x7o-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/e4dq666s4g-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/rskwvr3wx4-{0}-06098lyss8-06098lyss8.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ma7jy7r6mp-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ebuz7dmvd6-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/rnw58wub5w-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/qkc9wvqh4k-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/oub4o6sl2z-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/04zmfcglmr-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/fev2ocxrge-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/p60lwicnxx-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/4881v2xd2v-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/rdauy4qvaz-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/gv7vlefvuk-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/lxcqk6hu7b-{0}-493y06b0oq-493y06b0oq.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ll83w6o8ou-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/08nl98wv32-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/kqs07kmrbl-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/twgworun70-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ettws7u9rj-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/8r7yhakkwd-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/rd35kql2eo-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/h8eqvenutm-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/lcb3ernvdf-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ih37erxmck-{0}-47otxtyo56-47otxtyo56.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/tocr43vhq0-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/v9nxb2ml74-{0}-356vix0kms-356vix0kms.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ifbsrg0kwt-{0}-83jwlth58m-83jwlth58m.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/yqc2n30ego-{0}-mrlpezrjn3-mrlpezrjn3.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/bf2znaba8z-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/bj76rtgjpb-{0}-ag7o75518u-ag7o75518u.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/2uw7ux79po-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ea0vfxy56q-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/3ceuj12tfn-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ijot0om4wd-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/f7ucclxgnk-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/ul846okrug-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/9v8dynklht-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/hzpearqftm-{0}-mlv21k5csn-mlv21k5csn.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.build.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.development.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/swae.build.ex.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeM.F069A370.Up2Date
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/refint/CollegeManagementSystem.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.pdb
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.genruntimeconfig.cache
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/ref/CollegeManagementSystem.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.Build.Locator.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/zzna41om1t-{0}-xayanbtfcr-xayanbtfcr.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/gy3kiwh09h-{0}-bo0vbx37kv-bo0vbx37kv.gz
+/Users/shayadadhikari/Documents/MVC Databse/CollegeManagementSystem/obj/Debug/net10.0/compressed/fbsy5da52g-{0}-bo0vbx37kv-bo0vbx37kv.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/appsettings.Development.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.staticwebassets.endpoints.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/appsettings.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.staticwebassets.runtime.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.deps.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.runtimeconfig.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/CollegeManagementSystem.pdb
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Humanizer.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.Build.Locator.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Mono.TextTemplating.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/MySqlConnector.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/System.CodeDom.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.AttributedModel.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.Convention.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.Hosting.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.Runtime.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.csproj.AssemblyReference.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.AssemblyInfoInputs.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.AssemblyInfo.cs
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.csproj.CoreCompileInputs.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.RazorAssemblyInfo.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.RazorAssemblyInfo.cs
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/scopedcss/bundle/CollegeManagementSystem.styles.css
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/scopedcss/projectbundle/CollegeManagementSystem.bundle.scp.css
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/zzna41om1t-{0}-xayanbtfcr-xayanbtfcr.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/tj2752adt2-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/131xwovq4l-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/vfwy55lby7-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/fgqyaf26r9-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/1x4nmecaak-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ybg9xzhd2a-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/2vuudod182-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/hyr1qgjnoo-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/v7ahl3bhc0-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/atli1xf0qo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/osurvf1e9w-{0}-ub07r2b239-ub07r2b239.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/549qqwkhv1-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/udux3tabai-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/4hejuv2vky-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/yjp8wodec2-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/4kh8777lh9-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/q5315wmcv6-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/5uycx98f2i-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/5ov44pnqwe-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/f8hzr9f80o-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/qsoelexpzo-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/elwom5zu8b-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/29uv8b5x7o-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/e4dq666s4g-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/rskwvr3wx4-{0}-06098lyss8-06098lyss8.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ma7jy7r6mp-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ebuz7dmvd6-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/rnw58wub5w-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/qkc9wvqh4k-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/oub4o6sl2z-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/04zmfcglmr-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/fev2ocxrge-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/p60lwicnxx-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/4881v2xd2v-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/rdauy4qvaz-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/gv7vlefvuk-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/lxcqk6hu7b-{0}-493y06b0oq-493y06b0oq.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ll83w6o8ou-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/08nl98wv32-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/kqs07kmrbl-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/twgworun70-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ettws7u9rj-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/8r7yhakkwd-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/rd35kql2eo-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/h8eqvenutm-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/lcb3ernvdf-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ih37erxmck-{0}-47otxtyo56-47otxtyo56.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/tocr43vhq0-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/v9nxb2ml74-{0}-356vix0kms-356vix0kms.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ifbsrg0kwt-{0}-83jwlth58m-83jwlth58m.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/yqc2n30ego-{0}-mrlpezrjn3-mrlpezrjn3.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/bf2znaba8z-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/bj76rtgjpb-{0}-ag7o75518u-ag7o75518u.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/2uw7ux79po-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ea0vfxy56q-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/3ceuj12tfn-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ijot0om4wd-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/f7ucclxgnk-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/ul846okrug-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/9v8dynklht-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/hzpearqftm-{0}-mlv21k5csn-mlv21k5csn.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/gy3kiwh09h-{0}-bo0vbx37kv-bo0vbx37kv.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/compressed/fbsy5da52g-{0}-bo0vbx37kv-bo0vbx37kv.gz
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.build.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.development.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/swae.build.ex.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeM.F069A370.Up2Date
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/refint/CollegeManagementSystem.dll
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.pdb
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/CollegeManagementSystem.genruntimeconfig.cache
+/Users/shayadadhikari/Documents/CollegeManagementSystem/obj/Debug/net10.0/ref/CollegeManagementSystem.dll

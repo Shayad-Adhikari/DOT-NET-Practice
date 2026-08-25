@@ -1,0 +1,456 @@
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --primary-light: #eff6ff;
+
+    --text: #111827;
+    --muted: #6b7280;
+
+    --background: #f5f7fb;
+    --card: #ffffff;
+    --border: #e5e7eb;
+
+    --danger: #dc2626;
+    --danger-light: #fef2f2;
+}
+
+html {
+    font-size: 16px;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif;
+}
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+.navbar {
+    padding: 0.9rem 0;
+    background: #ffffff !important;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+    color: var(--text) !important;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.navbar-brand:hover {
+    color: var(--primary) !important;
+}
+
+.nav-link {
+    color: #4b5563 !important;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-left: 0.5rem;
+    padding: 0.5rem 0.8rem !important;
+    border-radius: 7px;
+    transition: 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary) !important;
+    background: var(--primary-light);
+}
+
+/* =========================
+   MAIN CONTENT
+   ========================= */
+
+.content-wrap {
+    min-height: calc(100vh - 126px);
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+}
+
+/* =========================
+   HOME PAGE
+   ========================= */
+
+.home-page {
+    max-width: 760px;
+    padding: 5rem 0;
+}
+
+.home-page h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 750;
+    letter-spacing: -0.04em;
+    margin-bottom: 1rem;
+}
+
+.home-text {
+    margin: 1rem 0 2rem;
+    color: var(--muted);
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.home-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+/* =========================
+   HEADINGS
+   ========================= */
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 1.75rem;
+}
+
+h1 {
+    margin: 0 0 0.4rem;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 750;
+    letter-spacing: -0.035em;
+}
+
+.eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.text-muted {
+    color: var(--muted) !important;
+}
+
+/* =========================
+   TABLE
+   ========================= */
+
+.table-shell {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.table {
+    min-width: 720px;
+    margin: 0;
+}
+
+.table thead {
+    background: #f8fafc;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.table th,
+.table td {
+    padding: 1rem 1.2rem;
+    border-color: var(--border);
+    vertical-align: middle;
+}
+
+.table tbody tr {
+    transition: background 0.15s ease;
+}
+
+.table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* =========================
+   ACTION LINKS
+   ========================= */
+
+.actions {
+    white-space: nowrap;
+    font-size: 0.88rem;
+}
+
+.actions a {
+    margin-left: 1rem;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.actions a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+.actions .delete-link {
+    color: var(--danger);
+}
+
+.actions .delete-link:hover {
+    color: #b91c1c;
+}
+
+.empty-state {
+    padding: 3rem !important;
+    color: var(--muted);
+    text-align: center;
+}
+
+/* =========================
+   BUTTONS
+   ========================= */
+
+.btn {
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.btn-outline-secondary {
+    color: #374151;
+    border-color: #d1d5db;
+    background: #ffffff;
+}
+
+.btn-outline-secondary:hover {
+    color: var(--text);
+    background: #f3f4f6;
+    border-color: #cbd5e1;
+}
+
+/* =========================
+   FORM
+   ========================= */
+
+.form-page {
+    max-width: 850px;
+}
+
+.student-form {
+    margin-top: 1.5rem;
+    padding: 2rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: #374151;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.form-control {
+    min-height: 44px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 0.65rem 0.8rem;
+    background: #ffffff;
+    color: var(--text);
+    transition: 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+/* =========================
+   DETAILS
+   ========================= */
+
+.details-page {
+    max-width: 760px;
+    padding: 2rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.details-list {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    margin: 2rem 0;
+    border-top: 1px solid var(--border);
+}
+
+.details-list dt,
+.details-list dd {
+    margin: 0;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.details-list dt {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.details-list dd {
+    color: var(--text);
+}
+
+/* =========================
+   DELETE
+   ========================= */
+
+.delete-page {
+    max-width: 650px;
+    padding: 2rem;
+    background: var(--card);
+    border: 1px solid #fecaca;
+    border-top: 4px solid var(--danger);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.delete-summary {
+    display: grid;
+    gap: 0.3rem;
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+    background: var(--danger-light);
+    border: 1px solid #fee2e2;
+    border-radius: 8px;
+}
+
+.delete-summary span {
+    color: var(--muted);
+}
+
+.btn-danger {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* =========================
+   VALIDATION
+   ========================= */
+
+.text-danger {
+    font-size: 0.8rem;
+    margin-top: 0.3rem;
+    display: block;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--border);
+    background: #ffffff;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .content-wrap {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    .home-page {
+        padding: 3rem 0;
+    }
+
+    .home-page h1 {
+        font-size: 2.5rem;
+    }
+
+    .home-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-actions .btn {
+        text-align: center;
+    }
+
+    .page-heading {
+        display: block;
+    }
+
+    .page-heading .btn {
+        margin-top: 1rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .student-form,
+    .details-page,
+    .delete-page {
+        padding: 1.25rem;
+    }
+
+    .details-list {
+        grid-template-columns: 1fr;
+    }
+
+    .details-list dt {
+        border-bottom: 0;
+        padding-bottom: 0.2rem;
+    }
+
+    .details-list dd {
+        padding-top: 0.2rem;
+    }
+}

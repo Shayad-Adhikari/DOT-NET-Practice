@@ -1,0 +1,13 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="home-page">
+    <p class="eyebrow">College Management System</p>
+    <h1>Welcome</h1>
+    <p class="home-text">Manage student information in one simple place.</p>
+    <div class="home-actions">
+        <a asp-controller="Student" asp-action="Index" class="btn btn-primary">View Students</a>
+        <a asp-controller="Student" asp-action="Create" class="btn btn-outline-secondary">Add Student</a>
+    </div>
+</div>
